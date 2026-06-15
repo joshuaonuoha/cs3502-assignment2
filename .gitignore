@@ -1,0 +1,13 @@
+# Compiled Files
+*.o
+*.out
+hello
+employee
+logwriter
+
+#Log Files
+*.log
+
+#Edito Backups
+*-
+*.swp
